@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:34:05.270Z",
+  "generatedAt": "2026-11-28T20:34:21.688Z",
   "ok": 29,
   "total": 32,
   "results": [
@@ -16,27 +16,27 @@
     {
       "step": "whales",
       "ok": true,
-      "ms": 5386
+      "ms": 4782
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 820
+      "ms": 649
     },
     {
       "step": "health",
       "ok": true,
-      "ms": 2
+      "ms": 3
     },
     {
       "step": "positions",
       "ok": true,
-      "ms": 122
+      "ms": 19
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 47
+      "ms": 31
     },
     {
       "step": "arb",
@@ -46,12 +46,12 @@
     {
       "step": "pools",
       "ok": true,
-      "ms": 321
+      "ms": 235
     },
     {
       "step": "riskgate",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "signals",
@@ -62,23 +62,23 @@
     {
       "step": "tracker",
       "ok": true,
-      "ms": 852
+      "ms": 225
     },
     {
       "step": "journal",
       "ok": false,
-      "ms": 1,
+      "ms": 2,
       "error": "The requested module './riskgate.mjs' does not provide an export named 'evaluate'"
     },
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 376
+      "ms": 217
     },
     {
       "step": "execute",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "treasury",
@@ -93,12 +93,12 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 172
+      "ms": 238
     },
     {
       "step": "trackrecord",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "leaderboard",
@@ -118,12 +118,12 @@
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 286
+      "ms": 15
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16340
+      "ms": 16299
     },
     {
       "step": "alerts",
@@ -143,7 +143,7 @@
     {
       "step": "subscribe",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "trial",

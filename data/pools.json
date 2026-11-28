@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-28T12:33:47.225Z",
+  "generatedAt": "2026-11-28T20:34:04.673Z",
   "count": 1,
   "pools": [
     {
-      "pair": "DCAT/USDC",
+      "pair": "UP/USDC",
       "dex": "pumpfun",
-      "mint": "DRTjoWenp3HQmaHQ89BbBAG1MxqK7XUudyLV5qAEhMX4",
-      "pairAddress": "2ZEoRyjiabGfZWUwdybfj5tJUBVY7s6KpQnaMNH48j8d",
-      "priceUsd": "0.00001186",
+      "mint": "76xqhzJRudhWDptD3tPXyEAwLfJHtu5Grv7BHdrcpump",
+      "pairAddress": "GGQA8oS5Sm3YpEkVYMfCqm2tonXrgbBjeQLrqkaEvZ6z",
+      "priceUsd": "0.00000006377",
       "liqUsd": 0,
-      "vol24Usd": 108126,
-      "ageMin": 906,
-      "change24h": 178,
+      "vol24Usd": 5694,
+      "ageMin": 6,
+      "change24h": -98.63,
       "risk": "LOW-LIQ",
       "riskColor": "red",
-      "url": "https://dexscreener.com/solana/2zeoryjiabgfzwuwdybfj5tjubvy7s6kpqnamnh48j8d"
+      "url": "https://dexscreener.com/solana/ggqa8os5sm3ypekvymfcqm2tonxrgbbjeqlrqkaevz6z"
     }
   ]
 }
