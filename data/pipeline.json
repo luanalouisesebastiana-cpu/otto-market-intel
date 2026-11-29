@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:34:21.688Z",
+  "generatedAt": "2026-11-29T01:38:36.685Z",
   "ok": 29,
   "total": 32,
   "results": [
@@ -11,32 +11,32 @@
     {
       "step": "portfolio",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "whales",
       "ok": true,
-      "ms": 4782
+      "ms": 3568
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 649
+      "ms": 446
     },
     {
       "step": "health",
       "ok": true,
-      "ms": 3
+      "ms": 2
     },
     {
       "step": "positions",
       "ok": true,
-      "ms": 19
+      "ms": 13
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 31
+      "ms": 24
     },
     {
       "step": "arb",
@@ -46,12 +46,12 @@
     {
       "step": "pools",
       "ok": true,
-      "ms": 235
+      "ms": 212
     },
     {
       "step": "riskgate",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "signals",
@@ -62,18 +62,18 @@
     {
       "step": "tracker",
       "ok": true,
-      "ms": 225
+      "ms": 155
     },
     {
       "step": "journal",
       "ok": false,
-      "ms": 2,
+      "ms": 1,
       "error": "The requested module './riskgate.mjs' does not provide an export named 'evaluate'"
     },
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 217
+      "ms": 154
     },
     {
       "step": "execute",
@@ -93,7 +93,7 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 238
+      "ms": 158
     },
     {
       "step": "trackrecord",
@@ -103,12 +103,12 @@
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 1
+      "ms": 4
     },
     {
       "step": "audit",
       "ok": true,
-      "ms": 2
+      "ms": 1
     },
     {
       "step": "position",
@@ -118,12 +118,12 @@
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 15
+      "ms": 14
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16299
+      "ms": 16208
     },
     {
       "step": "alerts",
@@ -143,7 +143,7 @@
     {
       "step": "subscribe",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "trial",

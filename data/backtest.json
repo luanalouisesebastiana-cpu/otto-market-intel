@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:34:05.361Z",
+  "generatedAt": "2026-11-29T01:38:20.447Z",
   "strategy": {
     "targetPct": 3,
     "stopPct": -8,
@@ -11,79 +11,79 @@
       "wins": 3,
       "losses": 0,
       "winRate": 0.001388888888888889,
-      "totalRet": -28.7,
-      "equity": 0.735,
+      "totalRet": -27.6,
+      "equity": 0.743,
       "maxDD": 36.5,
       "log": [
         {
           "i": 2150,
-          "entry": 59203.9,
-          "ret": -0.02,
-          "outcome": "hold",
-          "equity": 0.734
-        },
-        {
-          "i": 2151,
-          "entry": 59192.98,
-          "ret": -0.05,
-          "outcome": "hold",
-          "equity": 0.734
-        },
-        {
-          "i": 2152,
-          "entry": 59165.53,
-          "ret": -0.18,
-          "outcome": "hold",
-          "equity": 0.732
-        },
-        {
-          "i": 2153,
-          "entry": 59059.68,
-          "ret": 0.36,
-          "outcome": "hold",
-          "equity": 0.735
-        },
-        {
-          "i": 2154,
-          "entry": 59275.21,
-          "ret": 0.3,
-          "outcome": "hold",
-          "equity": 0.737
-        },
-        {
-          "i": 2155,
           "entry": 59454.48,
           "ret": 0.14,
           "outcome": "hold",
-          "equity": 0.738
+          "equity": 0.747
         },
         {
-          "i": 2156,
+          "i": 2151,
           "entry": 59539.97,
           "ret": -0.3,
           "outcome": "hold",
-          "equity": 0.736
+          "equity": 0.745
         },
         {
-          "i": 2157,
+          "i": 2152,
           "entry": 59359.64,
           "ret": 0.14,
           "outcome": "hold",
-          "equity": 0.737
+          "equity": 0.746
         },
         {
-          "i": 2158,
+          "i": 2153,
           "entry": 59443.28,
           "ret": -0.22,
           "outcome": "hold",
-          "equity": 0.735
+          "equity": 0.745
+        },
+        {
+          "i": 2154,
+          "entry": 59312.98,
+          "ret": -0.1,
+          "outcome": "hold",
+          "equity": 0.744
+        },
+        {
+          "i": 2155,
+          "entry": 59255.7,
+          "ret": 0.07,
+          "outcome": "hold",
+          "equity": 0.744
+        },
+        {
+          "i": 2156,
+          "entry": 59298.57,
+          "ret": 0.13,
+          "outcome": "hold",
+          "equity": 0.745
+        },
+        {
+          "i": 2157,
+          "entry": 59376,
+          "ret": -0.08,
+          "outcome": "hold",
+          "equity": 0.745
+        },
+        {
+          "i": 2158,
+          "entry": 59331.45,
+          "ret": -0.23,
+          "outcome": "hold",
+          "equity": 0.743
         },
         {
           "i": 2159,
-          "entry": 59312.98,
-          "ret": -0.08,
+          "entry": 59195.85,
+          "ret": -0.06,
           "outcome": "hold",
-          "equity": 0.735
+          "equity": 0.743
         }
       ]
     },
@@ -92,79 +92,79 @@
       "wins": 4,
       "losses": 0,
       "winRate": 0.001851851851851852,
-      "totalRet": -45.6,
-      "equity": 0.613,
+      "totalRet": -42.7,
+      "equity": 0.631,
       "maxDD": 45.1,
       "log": [
         {
           "i": 2150,
-          "entry": 1645.4,
-          "ret": 0.1,
-          "outcome": "hold",
-          "equity": 0.614
-        },
-        {
-          "i": 2151,
-          "entry": 1647.11,
-          "ret": -0.07,
-          "outcome": "hold",
-          "equity": 0.614
-        },
-        {
-          "i": 2152,
-          "entry": 1645.95,
-          "ret": -0.36,
-          "outcome": "hold",
-          "equity": 0.612
-        },
-        {
-          "i": 2153,
-          "entry": 1640.02,
-          "ret": 0.39,
-          "outcome": "hold",
-          "equity": 0.614
-        },
-        {
-          "i": 2154,
-          "entry": 1646.42,
-          "ret": 0.19,
-          "outcome": "hold",
-          "equity": 0.615
-        },
-        {
-          "i": 2155,
           "entry": 1649.53,
           "ret": 0.17,
           "outcome": "hold",
-          "equity": 0.616
+          "equity": 0.636
         },
         {
-          "i": 2156,
+          "i": 2151,
           "entry": 1652.39,
           "ret": -0.5,
           "outcome": "hold",
-          "equity": 0.613
+          "equity": 0.633
         },
         {
-          "i": 2157,
+          "i": 2152,
           "entry": 1644.17,
           "ret": 0.21,
           "outcome": "hold",
-          "equity": 0.614
+          "equity": 0.634
         },
         {
-          "i": 2158,
+          "i": 2153,
           "entry": 1647.64,
           "ret": -0.09,
           "outcome": "hold",
-          "equity": 0.614
+          "equity": 0.634
+        },
+        {
+          "i": 2154,
+          "entry": 1646.07,
+          "ret": -0.1,
+          "outcome": "hold",
+          "equity": 0.633
+        },
+        {
+          "i": 2155,
+          "entry": 1644.37,
+          "ret": -0.03,
+          "outcome": "hold",
+          "equity": 0.633
+        },
+        {
+          "i": 2156,
+          "entry": 1643.96,
+          "ret": 0.14,
+          "outcome": "hold",
+          "equity": 0.634
+        },
+        {
+          "i": 2157,
+          "entry": 1646.29,
+          "ret": -0.01,
+          "outcome": "hold",
+          "equity": 0.634
+        },
+        {
+          "i": 2158,
+          "entry": 1646.13,
+          "ret": -0.3,
+          "outcome": "hold",
+          "equity": 0.632
         },
         {
           "i": 2159,
-          "entry": 1646.07,
-          "ret": -0.12,
+          "entry": 1641.24,
+          "ret": -0.1,
           "outcome": "hold",
-          "equity": 0.613
+          "equity": 0.631
         }
       ]
     },
@@ -173,79 +173,79 @@
       "wins": 6,
       "losses": 0,
       "winRate": 0.002777777777777778,
-      "totalRet": -42.4,
-      "equity": 0.627,
+      "totalRet": -39.3,
+      "equity": 0.646,
       "maxDD": 49.6,
       "log": [
         {
           "i": 2150,
-          "entry": 70.69,
-          "ret": 0.29,
-          "outcome": "hold",
-          "equity": 0.631
-        },
-        {
-          "i": 2151,
-          "entry": 70.89,
-          "ret": -0.06,
-          "outcome": "hold",
-          "equity": 0.631
-        },
-        {
-          "i": 2152,
-          "entry": 70.84,
-          "ret": -0.87,
-          "outcome": "hold",
-          "equity": 0.625
-        },
-        {
-          "i": 2153,
-          "entry": 70.22,
-          "ret": 0.43,
-          "outcome": "hold",
-          "equity": 0.628
-        },
-        {
-          "i": 2154,
-          "entry": 70.52,
-          "ret": 0.16,
-          "outcome": "hold",
-          "equity": 0.629
-        },
-        {
-          "i": 2155,
           "entry": 70.64,
           "ret": 0.05,
           "outcome": "hold",
-          "equity": 0.629
+          "equity": 0.65
         },
         {
-          "i": 2156,
+          "i": 2151,
           "entry": 70.68,
           "ret": -0.6,
           "outcome": "hold",
-          "equity": 0.625
+          "equity": 0.646
         },
         {
-          "i": 2157,
+          "i": 2152,
           "entry": 70.25,
           "ret": 0.26,
           "outcome": "hold",
-          "equity": 0.627
+          "equity": 0.648
         },
         {
-          "i": 2158,
+          "i": 2153,
           "entry": 70.44,
           "ret": 0.09,
           "outcome": "hold",
-          "equity": 0.628
+          "equity": 0.648
+        },
+        {
+          "i": 2154,
+          "entry": 70.5,
+          "ret": -0.16,
+          "outcome": "hold",
+          "equity": 0.647
+        },
+        {
+          "i": 2155,
+          "entry": 70.39,
+          "ret": -0.12,
+          "outcome": "hold",
+          "equity": 0.646
+        },
+        {
+          "i": 2156,
+          "entry": 70.31,
+          "ret": 0.35,
+          "outcome": "hold",
+          "equity": 0.649
+        },
+        {
+          "i": 2157,
+          "entry": 70.55,
+          "ret": -0.13,
+          "outcome": "hold",
+          "equity": 0.648
+        },
+        {
+          "i": 2158,
+          "entry": 70.46,
+          "ret": -0.35,
+          "outcome": "hold",
+          "equity": 0.645
         },
         {
           "i": 2159,
-          "entry": 70.5,
-          "ret": -0.14,
+          "entry": 70.22,
+          "ret": 0.13,
           "outcome": "hold",
-          "equity": 0.627
+          "equity": 0.646
         }
       ]
     }
