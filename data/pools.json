@@ -1,20 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:38:19.974Z",
-  "count": 1,
-  "pools": [
-    {
-      "pair": "ՍЅᎠТ/USDC",
-      "dex": "meteoradbc",
-      "mint": "HNjXEaEWUF6DM7jDgfW2PbwZ79VGf51BfyxNQ7g6eUtz",
-      "pairAddress": "APVM5rQUD5VTDFbrpQRJGVKSqG4zwPD92fsXTSkrwN73",
-      "priceUsd": "0.000000000001976",
-      "liqUsd": 0,
-      "vol24Usd": 0,
-      "ageMin": 13,
-      "change24h": 42.42,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/apvm5rqud5vtdfbrpqrjgvksqg4zwpd92fsxtskrwn73"
-    }
-  ]
+  "generatedAt": "2026-11-29T09:25:37.538Z",
+  "count": 0,
+  "pools": []
 }
