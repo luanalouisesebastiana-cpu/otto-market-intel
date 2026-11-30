@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T18:01:59.506Z",
+  "generatedAt": "2026-11-30T00:05:09.243Z",
   "thresholdUsd": 100000,
   "whales": [],
-  "scanned": 40,
-  "note": "JUP: Cannot read properties of undefined (reading 'slice'); "
+  "scanned": 50,
+  "note": ""
 }
