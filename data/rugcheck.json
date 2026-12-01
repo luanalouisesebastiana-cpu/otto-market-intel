@@ -1,31 +1,27 @@
 {
-  "generatedAt": "2026-11-30T21:22:30.824Z",
+  "generatedAt": "2026-12-01T10:02:39.640Z",
   "results": [
     {
       "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-      "checkedAt": "2026-11-30T21:22:22.253Z",
-      "rpc": "ok",
+      "checkedAt": "2026-12-01T10:02:23.241Z",
+      "rpc": "unreachable",
       "flags": [
         {
-          "level": "OK",
-          "msg": "Mint authority renounced (supply fixed)"
+          "level": "WARN",
+          "msg": "RPC unreachable — could not verify mint authority on-chain"
         },
         {
           "level": "OK",
-          "msg": "Liquidity $209,004.39"
+          "msg": "Liquidity $217,417.48"
         }
       ],
-      "score": 100,
-      "decimals": 5,
-      "supply": "8799428050732719377",
-      "mintAuthority": null,
-      "freezeAuthority": null,
+      "score": 85,
       "dex": "orca",
       "pair": "Bonk/SOL",
-      "liquidityUsd": 209004.39,
-      "volume24Usd": 112073.74,
+      "liquidityUsd": 217417.48,
+      "volume24Usd": 118192.27,
       "pairCreatedAt": 1671980424000,
-      "priceChange24h": 1.22,
+      "priceChange24h": 4.99,
       "verdict": "LIKELY-SAFE"
     }
   ]
