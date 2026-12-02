@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-01T10:02:21.263Z",
-  "count": 4,
+  "generatedAt": "2026-12-02T07:56:48.045Z",
+  "count": 3,
   "pools": [
     {
       "pair": "SOL/USDT",
       "dex": "meteora",
       "mint": "So11111111111111111111111111111111111111112",
       "pairAddress": "HULPH39ikTov5n4AKVCbrPTG1rStXCcsdvu7Q1QpuayK",
-      "priceUsd": "73.54",
-      "liqUsd": 100348,
-      "vol24Usd": 3116,
-      "ageMin": 28,
-      "change24h": -0.12,
+      "priceUsd": "72.78",
+      "liqUsd": 99916,
+      "vol24Usd": 210420,
+      "ageMin": 1342,
+      "change24h": -1.16,
       "risk": "PASS",
       "riskColor": "green",
       "url": "https://dexscreener.com/solana/hulph39iktov5n4akvcbrptg1rstxccsdvu7q1qpuayk"
@@ -21,11 +21,11 @@
       "dex": "meteora",
       "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "pairAddress": "5kfEHdRZJ8tJn4E6MH5CATVD7s7zVN292rxs7AnPzgyp",
-      "priceUsd": "0.9985",
-      "liqUsd": 100178,
-      "vol24Usd": 4696,
-      "ageMin": 45,
-      "change24h": 0.03,
+      "priceUsd": "0.9995",
+      "liqUsd": 100380,
+      "vol24Usd": 117374,
+      "ageMin": 1359,
+      "change24h": 0.12,
       "risk": "PASS",
       "riskColor": "green",
       "url": "https://dexscreener.com/solana/5kfehdrzj8tjn4e6mh5catvd7s7zvn292rxs7anpzgyp"
@@ -38,25 +38,11 @@
       "priceUsd": "0.9987",
       "liqUsd": 0,
       "vol24Usd": 5311,
-      "ageMin": 108,
+      "ageMin": 1422,
       "change24h": 0.03,
       "risk": "LOW-LIQ",
       "riskColor": "red",
       "url": "https://dexscreener.com/solana/cystjckdzffb9vfcwx5sta7g2nvlozyo3vnlabml41t3"
-    },
-    {
-      "pair": "USDC/SOL",
-      "dex": "meteora",
-      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "pairAddress": "G9YS6shUToAkAjHfozfTeW552J4D4sWbje95BckDYiNh",
-      "priceUsd": "1.000076",
-      "liqUsd": 0,
-      "vol24Usd": 1709,
-      "ageMin": 922,
-      "change24h": 0.05,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/g9ys6shutoakajhfozftew552j4d4swbje95bckdyinh"
     }
   ]
 }
