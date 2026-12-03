@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-02T07:57:05.945Z",
+  "generatedAt": "2026-12-03T09:43:53.428Z",
   "ok": 29,
   "total": 32,
   "results": [
     {
       "step": "intel",
       "ok": true,
-      "ms": 3
+      "ms": 4
     },
     {
       "step": "portfolio",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "whales",
       "ok": true,
-      "ms": 5632
+      "ms": 6111
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 605
+      "ms": 722
     },
     {
       "step": "health",
@@ -31,27 +31,27 @@
     {
       "step": "positions",
       "ok": true,
-      "ms": 93
+      "ms": 218
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 29
+      "ms": 53
     },
     {
       "step": "arb",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "pools",
       "ok": true,
-      "ms": 156
+      "ms": 211
     },
     {
       "step": "riskgate",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "signals",
@@ -62,7 +62,7 @@
     {
       "step": "tracker",
       "ok": true,
-      "ms": 458
+      "ms": 564
     },
     {
       "step": "journal",
@@ -73,7 +73,7 @@
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 604
+      "ms": 451
     },
     {
       "step": "execute",
@@ -93,37 +93,37 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 226
+      "ms": 215
     },
     {
       "step": "trackrecord",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 1
+      "ms": 3
     },
     {
       "step": "audit",
       "ok": true,
-      "ms": 3
+      "ms": 2
     },
     {
       "step": "position",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 90
+      "ms": 291
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16505
+      "ms": 16447
     },
     {
       "step": "alerts",
@@ -133,7 +133,7 @@
     {
       "step": "fulfill",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "referral",
@@ -143,12 +143,12 @@
     {
       "step": "subscribe",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "trial",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "report",
