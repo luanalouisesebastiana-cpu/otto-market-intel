@@ -1,5 +1,20 @@
 {
-  "generatedAt": "2026-12-04T07:01:19.719Z",
-  "count": 0,
-  "pools": []
+  "generatedAt": "2026-12-04T15:53:47.509Z",
+  "count": 1,
+  "pools": [
+    {
+      "pair": "QUANT/USDC",
+      "dex": "pumpfun",
+      "mint": "GaBJy2vfk2HNMmvmEX7bBcoyQudDXfkLYghNtNRepump",
+      "pairAddress": "irEzTZyXstrhCT6JoFanSDtxtBgnCnTmtb9d7tiNVDZ",
+      "priceUsd": "0.00001058",
+      "liqUsd": 0,
+      "vol24Usd": 61663,
+      "ageMin": 455,
+      "change24h": 144,
+      "risk": "LOW-LIQ",
+      "riskColor": "red",
+      "url": "https://dexscreener.com/solana/ireztzyxstrhct6jofansdtxtbgncntmtb9d7tinvdz"
+    }
+  ]
 }
