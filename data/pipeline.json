@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T09:43:53.428Z",
+  "generatedAt": "2026-12-04T07:01:37.286Z",
   "ok": 29,
   "total": 32,
   "results": [
     {
       "step": "intel",
       "ok": true,
-      "ms": 4
+      "ms": 5
     },
     {
       "step": "portfolio",
@@ -16,12 +16,12 @@
     {
       "step": "whales",
       "ok": true,
-      "ms": 6111
+      "ms": 3597
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 722
+      "ms": 177
     },
     {
       "step": "health",
@@ -31,12 +31,12 @@
     {
       "step": "positions",
       "ok": true,
-      "ms": 218
+      "ms": 21
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 53
+      "ms": 33
     },
     {
       "step": "arb",
@@ -46,23 +46,23 @@
     {
       "step": "pools",
       "ok": true,
-      "ms": 211
+      "ms": 216
     },
     {
       "step": "riskgate",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "signals",
       "ok": false,
-      "ms": 1,
+      "ms": 2,
       "error": "The requested module './riskgate.mjs' does not provide an export named 'evaluate'"
     },
     {
       "step": "tracker",
       "ok": true,
-      "ms": 564
+      "ms": 445
     },
     {
       "step": "journal",
@@ -73,7 +73,7 @@
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 451
+      "ms": 548
     },
     {
       "step": "execute",
@@ -93,17 +93,17 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 215
+      "ms": 212
     },
     {
       "step": "trackrecord",
       "ok": true,
-      "ms": 2
+      "ms": 1
     },
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 3
+      "ms": 1
     },
     {
       "step": "audit",
@@ -118,12 +118,12 @@
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 291
+      "ms": 107
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16447
+      "ms": 16235
     },
     {
       "step": "alerts",
@@ -133,17 +133,17 @@
     {
       "step": "fulfill",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "referral",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "subscribe",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "trial",
@@ -153,7 +153,7 @@
     {
       "step": "report",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "reports-index",

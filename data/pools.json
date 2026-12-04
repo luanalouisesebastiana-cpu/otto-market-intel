@@ -1,20 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:43:35.439Z",
-  "count": 1,
-  "pools": [
-    {
-      "pair": "fiat/USDC",
-      "dex": "pumpfun",
-      "mint": "75c1hDXuPsw6UHbNec6tAecbnFVXmesKZoo8XicCaAUF",
-      "pairAddress": "EV5935nkMfFZt9WoC5quan6Q5wGezrVgDsxAwAor1EWK",
-      "priceUsd": "0.00001080",
-      "liqUsd": 0,
-      "vol24Usd": 17091,
-      "ageMin": 5,
-      "change24h": 146,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/ev5935nkmffzt9woc5quan6q5wgezrvgdsxawaor1ewk"
-    }
-  ]
+  "generatedAt": "2026-12-04T07:01:19.719Z",
+  "count": 0,
+  "pools": []
 }
