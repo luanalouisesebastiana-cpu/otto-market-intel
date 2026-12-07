@@ -1,62 +1,20 @@
 {
-  "generatedAt": "2026-12-07T00:47:31.558Z",
-  "count": 4,
+  "generatedAt": "2026-12-07T09:13:43.761Z",
+  "count": 1,
   "pools": [
-    {
-      "pair": "USDT/USDC",
-      "dex": "meteora",
-      "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-      "pairAddress": "5JzpVpAtChCVc7SBm3SRWa3rBdzFnv3vuArBQvpKmoDT",
-      "priceUsd": "0.9993",
-      "liqUsd": 1019,
-      "vol24Usd": 9,
-      "ageMin": 1178,
-      "change24h": 0.03,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/5jzpvpatchcvc7sbm3srwa3rbdzfnv3vuarbqvpkmodt"
-    },
-    {
-      "pair": "JUP/USDC",
-      "dex": "meteora",
-      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
-      "pairAddress": "CxkW5bCvdxTnmZpnmfBpAh3sSsyk7g54UiZMZnA3Rkmq",
-      "priceUsd": "0.2105",
-      "liqUsd": 1119,
-      "vol24Usd": 21720,
-      "ageMin": 1186,
-      "change24h": 8.4,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/cxkw5bcvdxtnmzpnmfbpah3sssyk7g54uizmzna3rkmq"
-    },
-    {
-      "pair": "USDT/SOL",
-      "dex": "meteora",
-      "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-      "pairAddress": "EVQ5sXPQvqVtiLHhFAYSr2ZEyStD8FpUHfDjqFUVMprj",
-      "priceUsd": "0.9989",
-      "liqUsd": 1109,
-      "vol24Usd": 204624,
-      "ageMin": 1237,
-      "change24h": -0.03,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/evq5sxpqvqvtilhhfaysr2zeystd8fpuhfdjqfuvmprj"
-    },
     {
       "pair": "USDC/SOL",
       "dex": "meteora",
       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "pairAddress": "2PraS1oYLZX24eT96wbCEosd7GHULPAiMoF7sj1HDjkF",
-      "priceUsd": "0.9993",
-      "liqUsd": 1245,
-      "vol24Usd": 915559,
-      "ageMin": 1239,
-      "change24h": 0.02,
+      "pairAddress": "HzSZX2UpQjVFJXWMvKTSLW83nVvUbwMCYfx9a1fqj1pT",
+      "priceUsd": "0.9998",
+      "liqUsd": 355,
+      "vol24Usd": 90150,
+      "ageMin": 410,
+      "change24h": 0.23,
       "risk": "LOW-LIQ",
       "riskColor": "red",
-      "url": "https://dexscreener.com/solana/2pras1oylzx24et96wbceosd7ghulpaimof7sj1hdjkf"
+      "url": "https://dexscreener.com/solana/hzszx2upqjvfjxwmvktslw83nvvubwmcyfx9a1fqj1pt"
     }
   ]
 }
