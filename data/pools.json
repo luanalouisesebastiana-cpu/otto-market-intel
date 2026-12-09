@@ -1,48 +1,20 @@
 {
-  "generatedAt": "2026-12-08T19:59:14.648Z",
-  "count": 3,
+  "generatedAt": "2026-12-09T04:34:55.862Z",
+  "count": 1,
   "pools": [
     {
       "pair": "USDC/SOL",
       "dex": "meteora",
       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "pairAddress": "AVBj9qZtTU3RsDM49naJzsftL4CitsLtyu7WVS8VCtia",
-      "priceUsd": "0.9983",
-      "liqUsd": 943,
-      "vol24Usd": 886984,
-      "ageMin": 702,
-      "change24h": -0.21,
+      "priceUsd": "0.9976",
+      "liqUsd": 3381,
+      "vol24Usd": 902322,
+      "ageMin": 1218,
+      "change24h": -0.28,
       "risk": "LOW-LIQ",
       "riskColor": "red",
       "url": "https://dexscreener.com/solana/avbj9qzttu3rsdm49najzsftl4citsltyu7wvs8vctia"
-    },
-    {
-      "pair": "USDC/SOL",
-      "dex": "meteora",
-      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "pairAddress": "781JFv7Ysd6dZpziNk4C8op2bnsjuY1in3WjjWxnZXaZ",
-      "priceUsd": "1.0034",
-      "liqUsd": 2850,
-      "vol24Usd": 817425,
-      "ageMin": 1416,
-      "change24h": 0.08,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/781jfv7ysd6dzpzink4c8op2bnsjuy1in3wjjwxnzxaz"
-    },
-    {
-      "pair": "USDC/SOL",
-      "dex": "meteora",
-      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "pairAddress": "54AtPn5pACV1b8Wb6B7ebkwV8A4RQS5Gos4ci6g9qD12",
-      "priceUsd": "0.9999",
-      "liqUsd": 3642,
-      "vol24Usd": 844632,
-      "ageMin": 1417,
-      "change24h": -0.1,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/54atpn5pacv1b8wb6b7ebkwv8a4rqs5gos4ci6g9qd12"
     }
   ]
 }
