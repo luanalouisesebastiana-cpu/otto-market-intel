@@ -1,20 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:34:55.862Z",
-  "count": 1,
-  "pools": [
-    {
-      "pair": "USDC/SOL",
-      "dex": "meteora",
-      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "pairAddress": "AVBj9qZtTU3RsDM49naJzsftL4CitsLtyu7WVS8VCtia",
-      "priceUsd": "0.9976",
-      "liqUsd": 3381,
-      "vol24Usd": 902322,
-      "ageMin": 1218,
-      "change24h": -0.28,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/avbj9qzttu3rsdm49najzsftl4citsltyu7wvs8vctia"
-    }
-  ]
+  "generatedAt": "2026-12-09T18:24:37.152Z",
+  "count": 0,
+  "pools": []
 }
