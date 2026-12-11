@@ -1,5 +1,62 @@
 {
-  "generatedAt": "2026-12-11T00:51:27.378Z",
-  "count": 0,
-  "pools": []
+  "generatedAt": "2026-12-11T15:56:06.838Z",
+  "count": 4,
+  "pools": [
+    {
+      "pair": "PYTH/VLT",
+      "dex": "meteora",
+      "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+      "pairAddress": "5Vyej2Ph12KCQU1U1RYLWa6ZbWwJKGYMXuicZyu2Vw12",
+      "priceUsd": "0.04184",
+      "liqUsd": 60,
+      "vol24Usd": 7,
+      "ageMin": 406,
+      "change24h": 9.99,
+      "risk": "LOW-LIQ",
+      "riskColor": "red",
+      "url": "https://dexscreener.com/solana/5vyej2ph12kcqu1u1rylwa6zbwwjkgymxuiczyu2vw12"
+    },
+    {
+      "pair": "Bonk/VLT",
+      "dex": "meteora",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "pairAddress": "FtoBfFFsjbZZB94Bp6Tn72RKa26sXWSvXEzuBtsgMAuy",
+      "priceUsd": "0.000001832",
+      "liqUsd": 58,
+      "vol24Usd": 7,
+      "ageMin": 415,
+      "change24h": 2.99,
+      "risk": "LOW-LIQ",
+      "riskColor": "red",
+      "url": "https://dexscreener.com/solana/ftobfffsjbzzb94bp6tn72rka26sxwsvxezubtsgmauy"
+    },
+    {
+      "pair": "POPCAT/VLT",
+      "dex": "meteora",
+      "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "pairAddress": "8hKABAjy4L8CBkSwSrsmV4XPQDDiWbRrjmNthgqEzXhv",
+      "priceUsd": "0.02438",
+      "liqUsd": 283,
+      "vol24Usd": 36,
+      "ageMin": 447,
+      "change24h": -2.51,
+      "risk": "LOW-LIQ",
+      "riskColor": "red",
+      "url": "https://dexscreener.com/solana/8hkabajy4l8cbkswsrsmv4xpqddiwbrrjmnthgqezxhv"
+    },
+    {
+      "pair": "BOME/VLT",
+      "dex": "meteora",
+      "mint": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+      "pairAddress": "EXYzU9asdKd8d559B9XEvCHyKKvM1SDkNUJGKp65DYSN",
+      "priceUsd": "0.0003839",
+      "liqUsd": 271,
+      "vol24Usd": 36,
+      "ageMin": 450,
+      "change24h": -7.99,
+      "risk": "LOW-LIQ",
+      "riskColor": "red",
+      "url": "https://dexscreener.com/solana/exyzu9asdkd8d559b9xevchykkvm1sdknujgkp65dysn"
+    }
+  ]
 }
