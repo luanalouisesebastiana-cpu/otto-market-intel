@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T17:36:47.169Z",
+  "generatedAt": "2026-12-16T23:34:32.051Z",
   "results": [
     {
       "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-      "checkedAt": "2026-12-16T17:36:30.514Z",
+      "checkedAt": "2026-12-16T23:34:15.408Z",
       "rpc": "unreachable",
       "flags": [
         {
@@ -12,16 +12,16 @@
         },
         {
           "level": "OK",
-          "msg": "Liquidity $190,238.97"
+          "msg": "Liquidity $190,219.01"
         }
       ],
       "score": 85,
       "dex": "orca",
       "pair": "Bonk/SOL",
-      "liquidityUsd": 190238.97,
-      "volume24Usd": 178457.78,
+      "liquidityUsd": 190219.01,
+      "volume24Usd": 213256.34,
       "pairCreatedAt": 1671980424000,
-      "priceChange24h": -0.26,
+      "priceChange24h": 1.76,
       "verdict": "LIKELY-SAFE"
     }
   ]
