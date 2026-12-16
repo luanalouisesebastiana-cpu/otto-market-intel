@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-15T13:23:42.505Z",
+  "generatedAt": "2026-12-16T06:42:46.252Z",
   "ok": 29,
   "total": 32,
   "results": [
     {
       "step": "intel",
       "ok": true,
-      "ms": 5
+      "ms": 4
     },
     {
       "step": "portfolio",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "whales",
       "ok": true,
-      "ms": 2648
+      "ms": 18722
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 591
+      "ms": 54
     },
     {
       "step": "health",
       "ok": true,
-      "ms": 2
+      "ms": 1
     },
     {
       "step": "positions",
       "ok": true,
-      "ms": 17
+      "ms": 47
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 27
+      "ms": 17
     },
     {
       "step": "arb",
@@ -46,12 +46,12 @@
     {
       "step": "pools",
       "ok": true,
-      "ms": 103
+      "ms": 101
     },
     {
       "step": "riskgate",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "signals",
@@ -62,7 +62,7 @@
     {
       "step": "tracker",
       "ok": true,
-      "ms": 182
+      "ms": 310
     },
     {
       "step": "journal",
@@ -73,12 +73,12 @@
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 164
+      "ms": 211
     },
     {
       "step": "execute",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "treasury",
@@ -93,7 +93,7 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 227
+      "ms": 61
     },
     {
       "step": "trackrecord",
@@ -103,7 +103,7 @@
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 3
+      "ms": 1
     },
     {
       "step": "audit",
@@ -118,17 +118,17 @@
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 16
+      "ms": 33
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16187
+      "ms": 16249
     },
     {
       "step": "alerts",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "fulfill",
@@ -148,7 +148,7 @@
     {
       "step": "trial",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "report",

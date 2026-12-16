@@ -1,20 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:23:25.708Z",
-  "count": 1,
-  "pools": [
-    {
-      "pair": "Bonk/SOL",
-      "dex": "meteora",
-      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-      "pairAddress": "4gb3tRJMqnCQxoZYxy3CSVQBNkJJmVAjxb1jSwYPusD4",
-      "priceUsd": "0.000001803",
-      "liqUsd": 69,
-      "vol24Usd": 31,
-      "ageMin": 566,
-      "change24h": 1.79,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/4gb3trjmqncqxozyxy3csvqbnkjjmvajxb1jswypusd4"
-    }
-  ]
+  "generatedAt": "2026-12-16T06:42:29.373Z",
+  "count": 0,
+  "pools": []
 }
