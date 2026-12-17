@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:31:31.842Z",
+  "generatedAt": "2026-12-17T10:31:37.469Z",
   "risk": {
     "stopPct": 8,
     "targetPct": 3
@@ -35,17 +35,14 @@
         "freeBankUsd": 100,
         "solPrice": 93
       },
-      "livePrice": 104.35,
-      "entry": 104.35,
-      "pnlPct": 0,
-      "liquidity": 2191050007.12,
-      "change24h": null,
-      "action": "HOLD",
+      "livePrice": null,
+      "pnlPct": null,
+      "action": "NO_PRICE",
       "status": "OPEN"
     }
   ],
   "stats": {
-    "totalDecisions": 135,
+    "totalDecisions": 136,
     "enters": 1
   }
 }
