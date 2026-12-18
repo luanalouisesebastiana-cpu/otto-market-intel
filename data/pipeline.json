@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:53:09.524Z",
+  "generatedAt": "2026-12-18T00:00:58.565Z",
   "ok": 29,
   "total": 32,
   "results": [
@@ -16,12 +16,12 @@
     {
       "step": "whales",
       "ok": true,
-      "ms": 4280
+      "ms": 4173
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 144
+      "ms": 189
     },
     {
       "step": "health",
@@ -31,22 +31,22 @@
     {
       "step": "positions",
       "ok": true,
-      "ms": 125
+      "ms": 119
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 35
+      "ms": 29
     },
     {
       "step": "arb",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "pools",
       "ok": true,
-      "ms": 150
+      "ms": 148
     },
     {
       "step": "riskgate",
@@ -56,24 +56,24 @@
     {
       "step": "signals",
       "ok": false,
-      "ms": 1,
+      "ms": 2,
       "error": "The requested module './riskgate.mjs' does not provide an export named 'evaluate'"
     },
     {
       "step": "tracker",
       "ok": true,
-      "ms": 514
+      "ms": 506
     },
     {
       "step": "journal",
       "ok": false,
-      "ms": 0,
+      "ms": 1,
       "error": "The requested module './riskgate.mjs' does not provide an export named 'evaluate'"
     },
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 338
+      "ms": 201
     },
     {
       "step": "execute",
@@ -93,17 +93,17 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 440
+      "ms": 350
     },
     {
       "step": "trackrecord",
       "ok": true,
-      "ms": 0
+      "ms": 3
     },
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 3
+      "ms": 1
     },
     {
       "step": "audit",
@@ -118,17 +118,17 @@
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 78
+      "ms": 147
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16517
+      "ms": 16911
     },
     {
       "step": "alerts",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "fulfill",
