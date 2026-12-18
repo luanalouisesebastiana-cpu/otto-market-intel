@@ -11,10 +11,10 @@
       "target": 107.4805,
       "stop": 96.002,
       "openedAt": "2026-11-02T21:04:11.425Z",
-      "status": "NO_PRICE",
+      "status": "OPEN",
       "sourceScore": null,
       "livePrice": 104.35,
-      "liveLiq": 2191050007.12,
+      "liveLiq": 2191050011.36,
       "pnlPct": 0
     },
     {
@@ -26,15 +26,15 @@
       "target": 107.4805,
       "stop": 96.002,
       "openedAt": "2026-11-02T21:06:58.338Z",
-      "status": "NO_PRICE",
+      "status": "OPEN",
       "sourceScore": null,
       "livePrice": 104.35,
-      "liveLiq": 2191050007.12,
+      "liveLiq": 2191050011.36,
       "pnlPct": 0
     }
   ],
   "closed": [],
-  "cycle": 138,
+  "cycle": 139,
   "equity": [
     {
       "t": "2026-11-02T21:04:11.413Z",
@@ -587,11 +587,15 @@
     {
       "t": "2026-12-18T05:10:39.747Z",
       "v": 100
+    },
+    {
+      "t": "2026-12-18T11:14:32.381Z",
+      "v": 100
     }
   ],
   "startedAt": "2026-11-02T21:04:11.389Z",
   "stats": {
-    "cycle": 138,
+    "cycle": 139,
     "open": 2,
     "closed": 0,
     "winRate": 0,
