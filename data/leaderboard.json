@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T16:46:56.284Z",
+  "generatedAt": "2026-12-18T20:53:23.299Z",
   "score": {
     "backtestedAssets": 3,
-    "avgBacktestReturnPct": -61.3,
+    "avgBacktestReturnPct": -60.9,
     "bestBacktestAsset": "BTC",
-    "bestBacktestReturnPct": -57.7,
+    "bestBacktestReturnPct": -57.3,
     "paperWinRate": 0,
     "paperClosedTrades": 0,
     "paperPnlUsd": 0,
@@ -23,9 +23,9 @@
       "wins": 5,
       "losses": 0,
       "winRate": 0.23,
-      "equity": 0.54,
+      "equity": 0.543,
       "maxDrawdown": 53.9,
-      "edgePct": -57.7
+      "edgePct": -57.3
     },
     {
       "asset": "ETH",
@@ -33,9 +33,9 @@
       "wins": 5,
       "losses": 0,
       "winRate": 0.23,
-      "equity": 0.533,
+      "equity": 0.532,
       "maxDrawdown": 56.6,
-      "edgePct": -58.1
+      "edgePct": -58.2
     },
     {
       "asset": "SOL",
@@ -43,9 +43,9 @@
       "wins": 5,
       "losses": 0,
       "winRate": 0.23,
-      "equity": 0.479,
+      "equity": 0.483,
       "maxDrawdown": 60,
-      "edgePct": -68.1
+      "edgePct": -67.2
     }
   ],
   "papertrade": {

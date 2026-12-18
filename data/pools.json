@@ -1,17 +1,31 @@
 {
-  "generatedAt": "2026-12-18T16:46:55.236Z",
-  "count": 1,
+  "generatedAt": "2026-12-18T20:53:22.697Z",
+  "count": 2,
   "pools": [
+    {
+      "pair": "AVY/BOME",
+      "dex": "orca",
+      "mint": "BwM7p1ujRPMC7ijgJmmdB2ozQv3iTXKMrCYHnGQXqL51",
+      "pairAddress": "9uD2pxZTBqVnALgj5LaoMNuAtGXxC5yT7DWJd2h9X4Ze",
+      "priceUsd": "0.000000002655",
+      "liqUsd": 0,
+      "vol24Usd": 0,
+      "ageMin": 124,
+      "change24h": -9.7,
+      "risk": "LOW-LIQ",
+      "riskColor": "red",
+      "url": "https://dexscreener.com/solana/9ud2pxztbqvnalgj5laomnuatgxxc5yt7dwjd2h9x4ze"
+    },
     {
       "pair": "USDC/SOL",
       "dex": "meteora",
       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "pairAddress": "Eku5WDdJ2HHVVjPMrZVbm5Ezvy7jkbb6TngYYj8KmFH9",
-      "priceUsd": "0.9968",
-      "liqUsd": 36325,
-      "vol24Usd": 7487,
-      "ageMin": 156,
-      "change24h": -0.33,
+      "priceUsd": "0.9988",
+      "liqUsd": 25906,
+      "vol24Usd": 11981,
+      "ageMin": 403,
+      "change24h": -0.13,
       "risk": "CAUTION",
       "riskColor": "orange",
       "url": "https://dexscreener.com/solana/eku5wddj2hhvvjpmrzvbm5ezvy7jkbb6tngyyj8kmfh9"
