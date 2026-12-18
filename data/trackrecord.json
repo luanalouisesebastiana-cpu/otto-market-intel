@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:53:23.295Z",
+  "generatedAt": "2026-12-18T23:59:33.504Z",
   "live": {
     "decisions": 1,
     "enters": 1,
@@ -27,19 +27,19 @@
   "backtest": [
     {
       "asset": "BTC",
-      "equity": 0.543,
+      "equity": 0.544,
       "maxDD": 53.9,
       "winRate": 0.0023148148148148147
     },
     {
       "asset": "ETH",
-      "equity": 0.532,
+      "equity": 0.541,
       "maxDD": 56.6,
       "winRate": 0.0023148148148148147
     },
     {
       "asset": "SOL",
-      "equity": 0.483,
+      "equity": 0.487,
       "maxDD": 60,
       "winRate": 0.0023148148148148147
     }
