@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:59:32.471Z",
+  "generatedAt": "2026-12-19T04:15:49.681Z",
   "count": 2,
   "pools": [
     {
@@ -10,7 +10,7 @@
       "priceUsd": "0.000000002540",
       "liqUsd": 0,
       "vol24Usd": 0,
-      "ageMin": 310,
+      "ageMin": 566,
       "change24h": -13.62,
       "risk": "LOW-LIQ",
       "riskColor": "red",
@@ -21,11 +21,11 @@
       "dex": "meteora",
       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "pairAddress": "Eku5WDdJ2HHVVjPMrZVbm5Ezvy7jkbb6TngYYj8KmFH9",
-      "priceUsd": "1.0016",
-      "liqUsd": 25769,
-      "vol24Usd": 12770,
-      "ageMin": 589,
-      "change24h": 0.15,
+      "priceUsd": "1.0014",
+      "liqUsd": 15662,
+      "vol24Usd": 15818,
+      "ageMin": 845,
+      "change24h": 0.13,
       "risk": "CAUTION",
       "riskColor": "orange",
       "url": "https://dexscreener.com/solana/eku5wddj2hhvvjpmrzvbm5ezvy7jkbb6tngyyj8kmfh9"
