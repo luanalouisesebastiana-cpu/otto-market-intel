@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:14:03.164Z",
+  "generatedAt": "2026-12-19T22:08:52.089Z",
   "risk": {
     "stopPct": 8,
     "targetPct": 3
@@ -45,7 +45,7 @@
     }
   ],
   "stats": {
-    "totalDecisions": 148,
+    "totalDecisions": 149,
     "enters": 1
   }
 }
