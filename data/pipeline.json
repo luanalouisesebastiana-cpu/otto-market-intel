@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:28:23.400Z",
+  "generatedAt": "2026-12-19T19:14:21.439Z",
   "ok": 29,
   "total": 32,
   "results": [
@@ -16,12 +16,12 @@
     {
       "step": "whales",
       "ok": true,
-      "ms": 1891
+      "ms": 5907
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 356
+      "ms": 441
     },
     {
       "step": "health",
@@ -31,12 +31,12 @@
     {
       "step": "positions",
       "ok": true,
-      "ms": 78
+      "ms": 212
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 92
+      "ms": 55
     },
     {
       "step": "arb",
@@ -46,7 +46,7 @@
     {
       "step": "pools",
       "ok": true,
-      "ms": 308
+      "ms": 263
     },
     {
       "step": "riskgate",
@@ -62,7 +62,7 @@
     {
       "step": "tracker",
       "ok": true,
-      "ms": 307
+      "ms": 634
     },
     {
       "step": "journal",
@@ -73,12 +73,12 @@
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 215
+      "ms": 412
     },
     {
       "step": "execute",
       "ok": true,
-      "ms": 2
+      "ms": 1
     },
     {
       "step": "treasury",
@@ -93,7 +93,7 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 305
+      "ms": 281
     },
     {
       "step": "trackrecord",
@@ -103,7 +103,7 @@
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "audit",
@@ -113,17 +113,17 @@
     {
       "step": "position",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 57
+      "ms": 161
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16121
+      "ms": 16447
     },
     {
       "step": "alerts",
@@ -133,12 +133,12 @@
     {
       "step": "fulfill",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "referral",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "subscribe",

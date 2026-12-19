@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:28:05.973Z",
+  "generatedAt": "2026-12-19T19:14:03.164Z",
   "risk": {
     "stopPct": 8,
     "targetPct": 3
@@ -38,14 +38,14 @@
       "livePrice": 104.35,
       "entry": 104.35,
       "pnlPct": 0,
-      "liquidity": 2191050024.63,
+      "liquidity": 2191050027.49,
       "change24h": null,
       "action": "HOLD",
       "status": "OPEN"
     }
   ],
   "stats": {
-    "totalDecisions": 147,
+    "totalDecisions": 148,
     "enters": 1
   }
 }

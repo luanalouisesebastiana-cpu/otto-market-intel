@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-19T15:28:06.374Z",
-  "count": 3,
+  "generatedAt": "2026-12-19T19:14:03.483Z",
+  "count": 2,
   "pools": [
     {
       "pair": "INUTILITY/USDT",
       "dex": "raydium",
       "mint": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
       "pairAddress": "Djw3GgvvTvCTebWJiSR2J1gPJKkYSnXVrYmrQy7xWjmF",
-      "priceUsd": "0.0002046",
-      "liqUsd": 31296,
-      "vol24Usd": 662407,
-      "ageMin": 215,
-      "change24h": 715,
+      "priceUsd": "0.0003022",
+      "liqUsd": 38635,
+      "vol24Usd": 888792,
+      "ageMin": 441,
+      "change24h": 1104,
       "risk": "CAUTION",
       "riskColor": "orange",
       "url": "https://dexscreener.com/solana/djw3ggvvtvctebwjisr2j1gpjkkysnxvrymrqy7xwjmf"
@@ -24,24 +24,10 @@
       "priceUsd": "0.02599",
       "liqUsd": 0,
       "vol24Usd": 35,
-      "ageMin": 219,
+      "ageMin": 445,
       "risk": "LOW-LIQ",
       "riskColor": "red",
       "url": "https://dexscreener.com/solana/23evpx4shynu8lw4qirjwkadckc54nkkgbliubx8avfh"
-    },
-    {
-      "pair": "AVY/BOME",
-      "dex": "orca",
-      "mint": "BwM7p1ujRPMC7ijgJmmdB2ozQv3iTXKMrCYHnGQXqL51",
-      "pairAddress": "9uD2pxZTBqVnALgj5LaoMNuAtGXxC5yT7DWJd2h9X4Ze",
-      "priceUsd": "0.000000002359",
-      "liqUsd": 0,
-      "vol24Usd": 0,
-      "ageMin": 1238,
-      "change24h": -19.76,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/9ud2pxztbqvnalgj5laomnuatgxxc5yt7dwjd2h9x4ze"
     }
   ]
 }
