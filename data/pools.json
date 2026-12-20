@@ -1,5 +1,20 @@
 {
-  "generatedAt": "2026-12-20T16:15:33.673Z",
-  "count": 0,
-  "pools": []
+  "generatedAt": "2026-12-20T20:12:31.132Z",
+  "count": 1,
+  "pools": [
+    {
+      "pair": "PHARAOH/BOME",
+      "dex": "raydium",
+      "mint": "4E3nK7QuiNnuvas9i7N3rKJrBEjCZbpVHEkHPEf9JANT",
+      "pairAddress": "3zNFo7k4FEFtCX9Nn9gxkNXW8C3Pok6zgUEKpzcZpzLJ",
+      "priceUsd": "0.00000009482",
+      "liqUsd": 25,
+      "vol24Usd": 3,
+      "ageMin": 67,
+      "change24h": -1.8,
+      "risk": "LOW-LIQ",
+      "riskColor": "red",
+      "url": "https://dexscreener.com/solana/3znfo7k4feftcx9nn9gxknxw8c3pok6zguekpzczpzlj"
+    }
+  ]
 }
