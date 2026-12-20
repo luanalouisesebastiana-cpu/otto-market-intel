@@ -1,33 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:22:41.823Z",
-  "count": 2,
-  "pools": [
-    {
-      "pair": "INUTILITY/USDT",
-      "dex": "raydium",
-      "mint": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
-      "pairAddress": "Djw3GgvvTvCTebWJiSR2J1gPJKkYSnXVrYmrQy7xWjmF",
-      "priceUsd": "0.0004921",
-      "liqUsd": 50327,
-      "vol24Usd": 1181349,
-      "ageMin": 1410,
-      "change24h": 1861,
-      "risk": "PASS",
-      "riskColor": "green",
-      "url": "https://dexscreener.com/solana/djw3ggvvtvctebwjisr2j1gpjkkysnxvrymrqy7xwjmf"
-    },
-    {
-      "pair": "POPCAT/USDC",
-      "dex": "raydium",
-      "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-      "pairAddress": "23evpX4sHynU8LW4QirJWkaDCKc54NkKgbLiuBx8AVfH",
-      "priceUsd": "0.02599",
-      "liqUsd": 0,
-      "vol24Usd": 35,
-      "ageMin": 1413,
-      "risk": "LOW-LIQ",
-      "riskColor": "red",
-      "url": "https://dexscreener.com/solana/23evpx4shynu8lw4qirjwkadckc54nkkgbliubx8avfh"
-    }
-  ]
+  "generatedAt": "2026-12-20T16:15:33.673Z",
+  "count": 0,
+  "pools": []
 }
