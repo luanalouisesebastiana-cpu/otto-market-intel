@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T20:12:48.590Z",
+  "generatedAt": "2026-12-20T23:31:59.581Z",
   "ok": 29,
   "total": 32,
   "results": [
     {
       "step": "intel",
       "ok": true,
-      "ms": 3
+      "ms": 4
     },
     {
       "step": "portfolio",
@@ -16,42 +16,42 @@
     {
       "step": "whales",
       "ok": true,
-      "ms": 5466
+      "ms": 4916
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 368
+      "ms": 572
     },
     {
       "step": "health",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "positions",
       "ok": true,
-      "ms": 106
+      "ms": 103
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 28
+      "ms": 39
     },
     {
       "step": "arb",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "pools",
       "ok": true,
-      "ms": 221
+      "ms": 226
     },
     {
       "step": "riskgate",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "signals",
@@ -62,7 +62,7 @@
     {
       "step": "tracker",
       "ok": true,
-      "ms": 443
+      "ms": 227
     },
     {
       "step": "journal",
@@ -73,7 +73,7 @@
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 330
+      "ms": 212
     },
     {
       "step": "execute",
@@ -93,12 +93,12 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 227
+      "ms": 337
     },
     {
       "step": "trackrecord",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "leaderboard",
@@ -108,7 +108,7 @@
     {
       "step": "audit",
       "ok": true,
-      "ms": 4
+      "ms": 3
     },
     {
       "step": "position",
@@ -118,12 +118,12 @@
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 91
+      "ms": 39
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16348
+      "ms": 16395
     },
     {
       "step": "alerts",
