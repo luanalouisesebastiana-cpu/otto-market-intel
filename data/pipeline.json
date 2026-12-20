@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T05:47:02.311Z",
+  "generatedAt": "2026-12-20T11:22:59.295Z",
   "ok": 29,
   "total": 32,
   "results": [
     {
       "step": "intel",
       "ok": true,
-      "ms": 3
+      "ms": 4
     },
     {
       "step": "portfolio",
@@ -16,27 +16,27 @@
     {
       "step": "whales",
       "ok": true,
-      "ms": 2402
+      "ms": 4905
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 478
+      "ms": 489
     },
     {
       "step": "health",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "positions",
       "ok": true,
-      "ms": 10
+      "ms": 108
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 18
+      "ms": 119
     },
     {
       "step": "arb",
@@ -46,7 +46,7 @@
     {
       "step": "pools",
       "ok": true,
-      "ms": 71
+      "ms": 343
     },
     {
       "step": "riskgate",
@@ -56,13 +56,13 @@
     {
       "step": "signals",
       "ok": false,
-      "ms": 1,
+      "ms": 4,
       "error": "The requested module './riskgate.mjs' does not provide an export named 'evaluate'"
     },
     {
       "step": "tracker",
       "ok": true,
-      "ms": 202
+      "ms": 522
     },
     {
       "step": "journal",
@@ -73,12 +73,12 @@
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 164
+      "ms": 277
     },
     {
       "step": "execute",
       "ok": true,
-      "ms": 5
+      "ms": 1
     },
     {
       "step": "treasury",
@@ -88,42 +88,42 @@
     {
       "step": "payout",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "backtest",
       "ok": true,
-      "ms": 223
+      "ms": 265
     },
     {
       "step": "trackrecord",
       "ok": true,
-      "ms": 2
+      "ms": 1
     },
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 8
+      "ms": 1
     },
     {
       "step": "audit",
       "ok": true,
-      "ms": 6
+      "ms": 4
     },
     {
       "step": "position",
       "ok": true,
-      "ms": 4
+      "ms": 0
     },
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 36
+      "ms": 69
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16132
+      "ms": 16281
     },
     {
       "step": "alerts",
@@ -148,12 +148,12 @@
     {
       "step": "trial",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "report",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "reports-index",
