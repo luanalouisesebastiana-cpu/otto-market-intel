@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:53:39.730Z",
+  "generatedAt": "2026-12-20T05:46:45.519Z",
   "count": 2,
   "pools": [
     {
@@ -7,11 +7,11 @@
       "dex": "raydium",
       "mint": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
       "pairAddress": "Djw3GgvvTvCTebWJiSR2J1gPJKkYSnXVrYmrQy7xWjmF",
-      "priceUsd": "0.0001969",
-      "liqUsd": 31466,
-      "vol24Usd": 1000015,
-      "ageMin": 781,
-      "change24h": 685,
+      "priceUsd": "0.0002046",
+      "liqUsd": 32194,
+      "vol24Usd": 1041727,
+      "ageMin": 1074,
+      "change24h": 715,
       "risk": "CAUTION",
       "riskColor": "orange",
       "url": "https://dexscreener.com/solana/djw3ggvvtvctebwjisr2j1gpjkkysnxvrymrqy7xwjmf"
@@ -24,7 +24,7 @@
       "priceUsd": "0.02599",
       "liqUsd": 0,
       "vol24Usd": 35,
-      "ageMin": 784,
+      "ageMin": 1078,
       "risk": "LOW-LIQ",
       "riskColor": "red",
       "url": "https://dexscreener.com/solana/23evpx4shynu8lw4qirjwkadckc54nkkgbliubx8avfh"

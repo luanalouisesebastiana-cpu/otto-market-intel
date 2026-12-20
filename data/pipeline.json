@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:53:56.936Z",
+  "generatedAt": "2026-12-20T05:47:02.311Z",
   "ok": 29,
   "total": 32,
   "results": [
@@ -16,12 +16,12 @@
     {
       "step": "whales",
       "ok": true,
-      "ms": 2704
+      "ms": 2402
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 582
+      "ms": 478
     },
     {
       "step": "health",
@@ -31,27 +31,27 @@
     {
       "step": "positions",
       "ok": true,
-      "ms": 40
+      "ms": 10
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 22
+      "ms": 18
     },
     {
       "step": "arb",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "pools",
       "ok": true,
-      "ms": 1004
+      "ms": 71
     },
     {
       "step": "riskgate",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "signals",
@@ -62,7 +62,7 @@
     {
       "step": "tracker",
       "ok": true,
-      "ms": 194
+      "ms": 202
     },
     {
       "step": "journal",
@@ -73,12 +73,12 @@
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 306
+      "ms": 164
     },
     {
       "step": "execute",
       "ok": true,
-      "ms": 0
+      "ms": 5
     },
     {
       "step": "treasury",
@@ -93,37 +93,37 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 173
+      "ms": 223
     },
     {
       "step": "trackrecord",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 0
+      "ms": 8
     },
     {
       "step": "audit",
       "ok": true,
-      "ms": 2
+      "ms": 6
     },
     {
       "step": "position",
       "ok": true,
-      "ms": 0
+      "ms": 4
     },
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 41
+      "ms": 36
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16481
+      "ms": 16132
     },
     {
       "step": "alerts",
@@ -164,7 +164,7 @@
     {
       "step": "rss",
       "ok": true,
-      "ms": 0
+      "ms": 1
     }
   ]
 }
