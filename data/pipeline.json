@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:09:09.707Z",
+  "generatedAt": "2026-12-20T00:53:56.936Z",
   "ok": 29,
   "total": 32,
   "results": [
@@ -16,37 +16,37 @@
     {
       "step": "whales",
       "ok": true,
-      "ms": 4577
+      "ms": 2704
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 745
+      "ms": 582
     },
     {
       "step": "health",
       "ok": true,
-      "ms": 43
+      "ms": 1
     },
     {
       "step": "positions",
       "ok": true,
-      "ms": 80
+      "ms": 40
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 39
+      "ms": 22
     },
     {
       "step": "arb",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "pools",
       "ok": true,
-      "ms": 209
+      "ms": 1004
     },
     {
       "step": "riskgate",
@@ -56,13 +56,13 @@
     {
       "step": "signals",
       "ok": false,
-      "ms": 2,
+      "ms": 1,
       "error": "The requested module './riskgate.mjs' does not provide an export named 'evaluate'"
     },
     {
       "step": "tracker",
       "ok": true,
-      "ms": 475
+      "ms": 194
     },
     {
       "step": "journal",
@@ -73,12 +73,12 @@
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 409
+      "ms": 306
     },
     {
       "step": "execute",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "treasury",
@@ -93,7 +93,7 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 147
+      "ms": 173
     },
     {
       "step": "trackrecord",
@@ -103,7 +103,7 @@
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 3
+      "ms": 0
     },
     {
       "step": "audit",
@@ -118,12 +118,12 @@
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 38
+      "ms": 41
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16240
+      "ms": 16481
     },
     {
       "step": "alerts",
@@ -133,22 +133,22 @@
     {
       "step": "fulfill",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "referral",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "subscribe",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "trial",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "report",
@@ -158,13 +158,13 @@
     {
       "step": "reports-index",
       "ok": false,
-      "ms": 0,
+      "ms": 1,
       "error": "Cannot find module '/home/runner/work/otto-market-intel/otto-market-intel/scripts/scripts/reports-index.mjs' imported from /home/runner/work/otto-market-intel/otto-market-intel/scripts/pipeline.mjs\nDid you mean to import \"./reports-index.mjs\"?"
     },
     {
       "step": "rss",
       "ok": true,
-      "ms": 1
+      "ms": 0
     }
   ]
 }
