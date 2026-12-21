@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:31:43.137Z",
+  "generatedAt": "2026-12-21T02:39:06.084Z",
   "live": {
     "decisions": 1,
     "enters": 1,
@@ -33,13 +33,13 @@
     },
     {
       "asset": "ETH",
-      "equity": 0.52,
+      "equity": 0.517,
       "maxDD": 56.5,
       "winRate": 0.0023148148148148147
     },
     {
       "asset": "SOL",
-      "equity": 0.467,
+      "equity": 0.473,
       "maxDD": 60,
       "winRate": 0.0023148148148148147
     }
