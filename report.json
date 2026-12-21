@@ -6,21 +6,21 @@
   "priceUsd": "1.00",
   "receiver": "EzG1xfdgX5RtSB79WVEkFMvGCq8bUVrG53zRK5TvY5NK",
   "usdcMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-  "generatedAt": "2026-12-21T01:34:45.951Z",
+  "generatedAt": "2026-12-21T07:55:56.953Z",
   "memoRequired": "REPORT",
   "note": "Self-service report generated from the live scan. Verified on-chain via public Solana RPC.",
   "macro": {
     "bitcoin": {
-      "usd": 45899,
-      "change24hPct": -2.275575346328168
+      "usd": 45941,
+      "change24hPct": -1.2793224946251684
     },
     "ethereum": {
-      "usd": 1516.21,
-      "change24hPct": -3.072693336504079
+      "usd": 1522.38,
+      "change24hPct": -1.8186891861527537
     },
     "solana": {
-      "usd": 58.76,
-      "change24hPct": -2.1325041527685036
+      "usd": 59.01,
+      "change24hPct": -1.1431528941610452
     }
   },
   "filters": {
@@ -35,8 +35,8 @@
       "pool": "Raydium",
       "address": "CoJH6Ch1xax8ikei2km6C8cXFUyQGJrudCsU7aYuwTA1",
       "priceUsd": 56.31,
-      "liquidityUsd": 1182373129.97,
-      "volume24hUsd": 505535.85,
+      "liquidityUsd": 1182373142.79,
+      "volume24hUsd": 508126.72,
       "change24hPct": null,
       "slippageEstPct": 0.01,
       "suggestedSizeSol": 0.008,
@@ -50,8 +50,8 @@
       "pool": "Raydium",
       "address": "PLf4pCJFFjLZ5bdZVKxAxK5pX4RMCamC3Vmd1JRaDFD",
       "priceUsd": 1.0003,
-      "liquidityUsd": 1000112216.72,
-      "volume24hUsd": 505413.57,
+      "liquidityUsd": 1000112225.2,
+      "volume24hUsd": 464913.44,
       "change24hPct": null,
       "slippageEstPct": 0.01,
       "suggestedSizeSol": 0.008,
@@ -61,21 +61,6 @@
     },
     {
       "rank": 3,
-      "pair": "SOLANA/USDC",
-      "pool": "Raydium",
-      "address": "2QRe5CZFojwi3LAdZjfw1tXWmzebHxXssGC1WgskGmy5",
-      "priceUsd": 0.03216,
-      "liquidityUsd": 32128509.79,
-      "volume24hUsd": 828843.2,
-      "change24hPct": null,
-      "slippageEstPct": 0.31,
-      "suggestedSizeSol": 0.008,
-      "stopLossPct": -8,
-      "reason": "passes all risk filters",
-      "verdict": "APPROVED"
-    },
-    {
-      "rank": 4,
       "pair": "SLX/USDC",
       "pool": "Raydium",
       "address": "CjEgLVLZ4VrXz4cogfwmNrx9khyp93NYpwqdCYpwjKko",
@@ -90,30 +75,30 @@
       "verdict": "APPROVED"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "pair": "JitoSOL/USDC",
       "pool": "Orca",
       "address": "5hWJUNTtEtKmKgDXpthJXXRRmJrz5vJ7uJzrUNVdrwLg",
-      "priceUsd": 77.32,
-      "liquidityUsd": 193055.22,
-      "volume24hUsd": 189478.53,
-      "change24hPct": -2.29,
-      "slippageEstPct": 51.8,
+      "priceUsd": 77.78,
+      "liquidityUsd": 193752.08,
+      "volume24hUsd": 192673.93,
+      "change24hPct": -1.11,
+      "slippageEstPct": 51.61,
       "suggestedSizeSol": 0.008,
       "stopLossPct": -8,
       "reason": "passes all risk filters",
       "verdict": "APPROVED"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "pair": "mSOL/USDC",
       "pool": "Orca",
       "address": "AqJ5JYNb7ApkJwvbuXxPnTtKeuizjvC1s2fkp382y9LC",
-      "priceUsd": 83.58,
-      "liquidityUsd": 113856.53,
-      "volume24hUsd": 100596.06,
-      "change24hPct": -2.25,
-      "slippageEstPct": 87.83,
+      "priceUsd": 84.061,
+      "liquidityUsd": 114232.28,
+      "volume24hUsd": 104741,
+      "change24hPct": -1.01,
+      "slippageEstPct": 87.54,
       "suggestedSizeSol": 0.008,
       "stopLossPct": -8,
       "reason": "passes all risk filters",
@@ -123,35 +108,35 @@
   "rejected": [
     {
       "pair": "SOL/USDC",
-      "reason": "vol24h $67040.17 <= $100000"
+      "reason": "vol24h $62640.39 <= $100000"
     },
     {
       "pair": "SOL/USDC",
-      "reason": "vol24h $93396.03 <= $100000"
+      "reason": "vol24h $84596.21 <= $100000"
     },
     {
       "pair": "SOL/USDC",
-      "reason": "vol24h $93400.02 <= $100000"
+      "reason": "vol24h $84600.21 <= $100000"
     },
     {
       "pair": "Solana/USDC",
-      "reason": "vol24h $613.99 <= $100000"
+      "reason": "vol24h $632.89 <= $100000"
     },
     {
       "pair": "SOL-USDT/USDC",
-      "reason": "vol24h $93396.03 <= $100000"
+      "reason": "vol24h $84596.21 <= $100000"
     },
     {
       "pair": "SOL-USDT/USDC",
-      "reason": "vol24h $93396.03 <= $100000"
+      "reason": "vol24h $84596.21 <= $100000"
     },
     {
       "pair": "SOL-USDT/USDC",
-      "reason": "vol24h $93395.76 <= $100000"
+      "reason": "vol24h $66997.11 <= $100000"
     },
     {
       "pair": "SOL-USDT/USDC",
-      "reason": "vol24h $93396.03 <= $100000"
+      "reason": "vol24h $84596.21 <= $100000"
     }
   ],
   "policy": {
