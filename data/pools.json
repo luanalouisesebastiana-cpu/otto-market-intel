@@ -1,5 +1,20 @@
 {
-  "generatedAt": "2026-12-22T15:30:05.297Z",
-  "count": 0,
-  "pools": []
+  "generatedAt": "2026-12-22T20:59:22.138Z",
+  "count": 1,
+  "pools": [
+    {
+      "pair": "JUP/HYPE",
+      "dex": "meteora",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "pairAddress": "21ZMuoDChySft9LWZF72Us4Tyg4oRiG52MMHZTe1uACc",
+      "priceUsd": "0.1921",
+      "liqUsd": 103,
+      "vol24Usd": 35492,
+      "ageMin": 184,
+      "change24h": 3.62,
+      "risk": "LOW-LIQ",
+      "riskColor": "red",
+      "url": "https://dexscreener.com/solana/21zmuodchysft9lwzf72us4tyg4orig52mmhzte1uacc"
+    }
+  ]
 }
