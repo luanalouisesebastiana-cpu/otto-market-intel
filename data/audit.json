@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:25:55.371Z",
+  "generatedAt": "2026-12-22T01:41:16.461Z",
   "agent": "Otto (Kovantu Digital)",
   "wallet": "EzG1xfdgX5RtSB79WVEkFMvGCq8bUVrG53zRK5TvY5NK",
   "creator": "4jHgP6hDvcW5TU9pqf5HPdLnJD5hdTfFtZkawhJWEHjU",
@@ -12,7 +12,7 @@
     "reserveSol": 0.01
   },
   "counts": {
-    "decisions": 159,
+    "decisions": 160,
     "closed": 0,
     "wins": 0
   },
@@ -37,7 +37,7 @@
       },
       {
         "asset": "SOL",
-        "equity": 0.453,
+        "equity": 0.455,
         "maxDD": 60,
         "winRate": 0.0023148148148148147
       }
