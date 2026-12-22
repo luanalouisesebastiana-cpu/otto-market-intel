@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T01:41:32.893Z",
+  "generatedAt": "2026-12-22T07:57:22.292Z",
   "ok": 29,
   "total": 32,
   "results": [
     {
       "step": "intel",
       "ok": true,
-      "ms": 3
+      "ms": 4
     },
     {
       "step": "portfolio",
@@ -16,64 +16,64 @@
     {
       "step": "whales",
       "ok": true,
-      "ms": 4916
+      "ms": 5245
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 442
+      "ms": 626
     },
     {
       "step": "health",
       "ok": true,
-      "ms": 90
+      "ms": 3
     },
     {
       "step": "positions",
       "ok": true,
-      "ms": 48
+      "ms": 43
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 44
+      "ms": 41
     },
     {
       "step": "arb",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "pools",
       "ok": true,
-      "ms": 279
+      "ms": 212
     },
     {
       "step": "riskgate",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "signals",
-      "ok": false,
-      "ms": 1,
-      "error": "The requested module './riskgate.mjs' does not provide an export named 'evaluate'"
-    },
-    {
-      "step": "tracker",
-      "ok": true,
-      "ms": 292
-    },
-    {
-      "step": "journal",
       "ok": false,
       "ms": 2,
       "error": "The requested module './riskgate.mjs' does not provide an export named 'evaluate'"
     },
     {
+      "step": "tracker",
+      "ok": true,
+      "ms": 200
+    },
+    {
+      "step": "journal",
+      "ok": false,
+      "ms": 0,
+      "error": "The requested module './riskgate.mjs' does not provide an export named 'evaluate'"
+    },
+    {
       "step": "autonomous",
       "ok": true,
-      "ms": 352
+      "ms": 224
     },
     {
       "step": "execute",
@@ -83,7 +83,7 @@
     {
       "step": "treasury",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "payout",
@@ -93,7 +93,7 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 186
+      "ms": 135
     },
     {
       "step": "trackrecord",
@@ -103,12 +103,12 @@
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 3
+      "ms": 4
     },
     {
       "step": "audit",
       "ok": true,
-      "ms": 2
+      "ms": 1
     },
     {
       "step": "position",
@@ -118,12 +118,12 @@
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 65
+      "ms": 35
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16361
+      "ms": 16304
     },
     {
       "step": "alerts",
@@ -133,27 +133,27 @@
     {
       "step": "fulfill",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "referral",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "subscribe",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "trial",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "report",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "reports-index",
