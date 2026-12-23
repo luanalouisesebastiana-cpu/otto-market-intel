@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:11:02.903Z",
+  "generatedAt": "2026-12-23T14:51:07.722Z",
   "live": {
     "decisions": 1,
     "enters": 1,
@@ -27,13 +27,13 @@
   "backtest": [
     {
       "asset": "BTC",
-      "equity": 0.539,
+      "equity": 0.538,
       "maxDD": 53.7,
-      "winRate": 0.002779064381658175
+      "winRate": 0.002777777777777778
     },
     {
       "asset": "ETH",
-      "equity": 0.531,
+      "equity": 0.529,
       "maxDD": 56.1,
       "winRate": 0.0023148148148148147
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:11:01.550Z",
+  "generatedAt": "2026-12-23T14:51:07.054Z",
   "count": 1,
   "pools": [
     {
@@ -8,10 +8,10 @@
       "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
       "pairAddress": "21ZMuoDChySft9LWZF72Us4Tyg4oRiG52MMHZTe1uACc",
       "priceUsd": "0.1891",
-      "liqUsd": 103,
-      "vol24Usd": 133047,
-      "ageMin": 796,
-      "change24h": 2.02,
+      "liqUsd": 102,
+      "vol24Usd": 133194,
+      "ageMin": 1256,
+      "change24h": 2.03,
       "risk": "LOW-LIQ",
       "riskColor": "red",
       "url": "https://dexscreener.com/solana/21zmuodchysft9lwzf72us4tyg4orig52mmhzte1uacc"
