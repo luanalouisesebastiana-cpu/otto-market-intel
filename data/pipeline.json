@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:19:05.715Z",
+  "generatedAt": "2026-12-24T00:34:13.467Z",
   "ok": 29,
   "total": 32,
   "results": [
@@ -11,32 +11,32 @@
     {
       "step": "portfolio",
       "ok": true,
-      "ms": 2
+      "ms": 1
     },
     {
       "step": "whales",
       "ok": true,
-      "ms": 1891
+      "ms": 5922
     },
     {
       "step": "perp",
       "ok": true,
-      "ms": 642
+      "ms": 637
     },
     {
       "step": "health",
       "ok": true,
-      "ms": 3
+      "ms": 2
     },
     {
       "step": "positions",
       "ok": true,
-      "ms": 45
+      "ms": 147
     },
     {
       "step": "paper",
       "ok": true,
-      "ms": 30
+      "ms": 57
     },
     {
       "step": "arb",
@@ -46,7 +46,7 @@
     {
       "step": "pools",
       "ok": true,
-      "ms": 134
+      "ms": 377
     },
     {
       "step": "riskgate",
@@ -62,7 +62,7 @@
     {
       "step": "tracker",
       "ok": true,
-      "ms": 359
+      "ms": 627
     },
     {
       "step": "journal",
@@ -73,12 +73,12 @@
     {
       "step": "autonomous",
       "ok": true,
-      "ms": 211
+      "ms": 513
     },
     {
       "step": "execute",
       "ok": true,
-      "ms": 2
+      "ms": 1
     },
     {
       "step": "treasury",
@@ -93,22 +93,22 @@
     {
       "step": "backtest",
       "ok": true,
-      "ms": 108
+      "ms": 358
     },
     {
       "step": "trackrecord",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "leaderboard",
       "ok": true,
-      "ms": 4
+      "ms": 1
     },
     {
       "step": "audit",
       "ok": true,
-      "ms": 2
+      "ms": 4
     },
     {
       "step": "position",
@@ -118,17 +118,17 @@
     {
       "step": "papertrade",
       "ok": true,
-      "ms": 40
+      "ms": 141
     },
     {
       "step": "rugcheck",
       "ok": true,
-      "ms": 16189
+      "ms": 16406
     },
     {
       "step": "alerts",
       "ok": true,
-      "ms": 1
+      "ms": 2
     },
     {
       "step": "fulfill",
@@ -138,12 +138,12 @@
     {
       "step": "referral",
       "ok": true,
-      "ms": 1
+      "ms": 0
     },
     {
       "step": "subscribe",
       "ok": true,
-      "ms": 0
+      "ms": 1
     },
     {
       "step": "trial",
@@ -153,18 +153,18 @@
     {
       "step": "report",
       "ok": true,
-      "ms": 2
+      "ms": 1
     },
     {
       "step": "reports-index",
       "ok": false,
-      "ms": 0,
+      "ms": 1,
       "error": "Cannot find module '/home/runner/work/otto-market-intel/otto-market-intel/scripts/scripts/reports-index.mjs' imported from /home/runner/work/otto-market-intel/otto-market-intel/scripts/pipeline.mjs\nDid you mean to import \"./reports-index.mjs\"?"
     },
     {
       "step": "rss",
       "ok": true,
-      "ms": 0
+      "ms": 1
     }
   ]
 }

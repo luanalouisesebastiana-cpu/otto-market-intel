@@ -1,17 +1,31 @@
 {
-  "generatedAt": "2026-12-23T20:18:48.784Z",
-  "count": 1,
+  "generatedAt": "2026-12-24T00:33:55.400Z",
+  "count": 2,
   "pools": [
+    {
+      "pair": "JUP/USDC",
+      "dex": "meteora",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "pairAddress": "5o9MaAJuNFY2PzkjtyyvN9vWPdaRuKiuPSSsiAGXbpCu",
+      "priceUsd": "0.1918",
+      "liqUsd": 5000,
+      "vol24Usd": 73,
+      "ageMin": 251,
+      "change24h": 0.03,
+      "risk": "CAUTION",
+      "riskColor": "orange",
+      "url": "https://dexscreener.com/solana/5o9maajunfy2pzkjtyyvn9vwpdarukiupsssiagxbpcu"
+    },
     {
       "pair": "JUP/MET",
       "dex": "meteora",
       "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
       "pairAddress": "9eFDMGeRzPFPcVQ4F7YkkBUhXxjH5Soj1umnCWRSjfVK",
-      "priceUsd": "0.2098",
-      "liqUsd": 2042,
-      "vol24Usd": 83,
-      "ageMin": 63,
-      "change24h": -0.36,
+      "priceUsd": "0.2120",
+      "liqUsd": 2048,
+      "vol24Usd": 223,
+      "ageMin": 318,
+      "change24h": 0.66,
       "risk": "LOW-LIQ",
       "riskColor": "red",
       "url": "https://dexscreener.com/solana/9efdmgerzpfpcvq4f7ykkbuhxxjh5soj1umncwrsjfvk"

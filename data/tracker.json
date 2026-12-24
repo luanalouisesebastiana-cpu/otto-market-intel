@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:18:49.145Z",
+  "generatedAt": "2026-12-24T00:33:56.028Z",
   "policy": {
     "stopPct": -8,
     "note": "exit at target or -8% stop; read-only verification"
@@ -19,7 +19,7 @@
       "liveUSD": 104.35,
       "liveSource": "dexscreener",
       "pair": "SOL/USDC",
-      "liqUsd": 2191049972.56,
+      "liqUsd": 2191049976.27,
       "pnlPct": 0,
       "pnlSOL": 0,
       "sizeSOL": 0.0024,
@@ -76,7 +76,7 @@
       "liveUSD": 76.064,
       "liveSource": "dexscreener",
       "pair": "SOL/USDC",
-      "liqUsd": 1597167482.56,
+      "liqUsd": 1597167486.27,
       "pnlPct": 0,
       "pnlSOL": 0,
       "sizeSOL": 0.0024,
