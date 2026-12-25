@@ -1,5 +1,5 @@
 {
-  "cycle": "2026-12-25T12:48:48.634Z",
+  "cycle": "2026-12-25T19:07:03.387Z",
   "decision": "OBSERVE",
   "reason": "free bank 0.0000 SOL below minimum lot — preserve capital",
   "chosen": null,
@@ -9,18 +9,18 @@
   "top": {
     "symbol": "SOL",
     "score": 1,
-    "liq": 15573970.28,
-    "vol": 33221565.54
+    "liq": 15503338.18,
+    "vol": 25788801.95
   },
   "macro": {
     "bitcoin": {
-      "usd": 50258
+      "usd": 49447
     },
     "ethereum": {
-      "usd": 1608.11
+      "usd": 1575.23
     },
     "solana": {
-      "usd": 62.26
+      "usd": 61.03
     }
   },
   "validation": [

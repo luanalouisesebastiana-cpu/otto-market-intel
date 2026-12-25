@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:48:47.994Z",
+  "generatedAt": "2026-12-25T19:07:02.669Z",
   "count": 1,
   "pools": [
     {
@@ -10,7 +10,7 @@
       "priceUsd": "0.0004128",
       "liqUsd": 0,
       "vol24Usd": 0,
-      "ageMin": 624,
+      "ageMin": 1002,
       "change24h": 0.76,
       "risk": "LOW-LIQ",
       "riskColor": "red",
