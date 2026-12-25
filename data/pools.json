@@ -1,20 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:04:43.350Z",
-  "count": 1,
-  "pools": [
-    {
-      "pair": "JUP/USDC",
-      "dex": "meteora",
-      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
-      "pairAddress": "5o9MaAJuNFY2PzkjtyyvN9vWPdaRuKiuPSSsiAGXbpCu",
-      "priceUsd": "0.1920",
-      "liqUsd": 5000,
-      "vol24Usd": 73,
-      "ageMin": 1421,
-      "change24h": 0.14,
-      "risk": "CAUTION",
-      "riskColor": "orange",
-      "url": "https://dexscreener.com/solana/5o9maajunfy2pzkjtyyvn9vwpdarukiupsssiagxbpcu"
-    }
-  ]
+  "generatedAt": "2026-12-25T00:09:15.157Z",
+  "count": 0,
+  "pools": []
 }
