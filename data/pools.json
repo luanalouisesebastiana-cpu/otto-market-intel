@@ -1,5 +1,19 @@
 {
-  "generatedAt": "2026-12-25T00:09:15.157Z",
-  "count": 0,
-  "pools": []
+  "generatedAt": "2026-12-25T05:51:42.752Z",
+  "count": 1,
+  "pools": [
+    {
+      "pair": "BOME/SleepyCat",
+      "dex": "meteora",
+      "mint": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+      "pairAddress": "8ACS1Zuf6XAcQTgP1tmFnCCMQ1VpyyyTENRiYueteQGv",
+      "priceUsd": "0.0004096",
+      "liqUsd": 0,
+      "vol24Usd": 0,
+      "ageMin": 207,
+      "risk": "LOW-LIQ",
+      "riskColor": "red",
+      "url": "https://dexscreener.com/solana/8acs1zuf6xacqtgp1tmfnccmq1vpyyytenriyueteqgv"
+    }
+  ]
 }
