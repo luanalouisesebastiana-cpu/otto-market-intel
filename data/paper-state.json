@@ -14,7 +14,7 @@
       "status": "OPEN",
       "sourceScore": null,
       "livePrice": 104.35,
-      "liveLiq": 2191049997.98,
+      "liveLiq": 2191049999.93,
       "pnlPct": 0
     },
     {
@@ -29,12 +29,12 @@
       "status": "OPEN",
       "sourceScore": null,
       "livePrice": 104.35,
-      "liveLiq": 2191049997.98,
+      "liveLiq": 2191049999.93,
       "pnlPct": 0
     }
   ],
   "closed": [],
-  "cycle": 174,
+  "cycle": 175,
   "equity": [
     {
       "t": "2026-11-02T21:04:11.413Z",
@@ -731,11 +731,15 @@
     {
       "t": "2026-12-26T03:12:04.138Z",
       "v": 100
+    },
+    {
+      "t": "2026-12-26T09:52:24.794Z",
+      "v": 100
     }
   ],
   "startedAt": "2026-11-02T21:04:11.389Z",
   "stats": {
-    "cycle": 174,
+    "cycle": 175,
     "open": 2,
     "closed": 0,
     "winRate": 0,

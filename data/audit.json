@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:12:05.465Z",
+  "generatedAt": "2026-12-26T09:52:26.039Z",
   "agent": "Otto (Kovantu Digital)",
   "wallet": "EzG1xfdgX5RtSB79WVEkFMvGCq8bUVrG53zRK5TvY5NK",
   "creator": "4jHgP6hDvcW5TU9pqf5HPdLnJD5hdTfFtZkawhJWEHjU",
@@ -12,7 +12,7 @@
     "reserveSol": 0.01
   },
   "counts": {
-    "decisions": 177,
+    "decisions": 178,
     "closed": 0,
     "wins": 0
   },
@@ -25,19 +25,19 @@
     "backtestEdge": [
       {
         "asset": "BTC",
-        "equity": 0.564,
+        "equity": 0.554,
         "maxDD": 53.7,
         "winRate": 0.002777777777777778
       },
       {
         "asset": "ETH",
-        "equity": 0.547,
+        "equity": 0.54,
         "maxDD": 56.1,
         "winRate": 0.0023148148148148147
       },
       {
         "asset": "SOL",
-        "equity": 0.47,
+        "equity": 0.45,
         "maxDD": 60,
         "winRate": 0.002777777777777778
       }
