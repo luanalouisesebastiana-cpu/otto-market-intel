@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:25:07.370Z",
+  "generatedAt": "2026-12-26T03:12:04.838Z",
   "policy": {
     "stopPct": -8,
     "note": "exit at target or -8% stop; read-only verification"
@@ -19,7 +19,7 @@
       "liveUSD": 104.35,
       "liveSource": "dexscreener",
       "pair": "SOL/USDC",
-      "liqUsd": 2191049996.03,
+      "liqUsd": 2191049997.98,
       "pnlPct": 0,
       "pnlSOL": 0,
       "sizeSOL": 0.0024,
@@ -38,7 +38,7 @@
       "liveUSD": 2.07,
       "liveSource": "dexscreener",
       "pair": "RAY/USDC",
-      "liqUsd": 2069709604.13,
+      "liqUsd": 2069709604.16,
       "pnlPct": 0,
       "pnlSOL": 0,
       "sizeSOL": 0.0024,
@@ -57,7 +57,7 @@
       "liveUSD": 77.49,
       "liveSource": "dexscreener",
       "pair": "SOL/USDC",
-      "liqUsd": 1627150137.89,
+      "liqUsd": 1627150140.4,
       "pnlPct": 0,
       "pnlSOL": 0,
       "sizeSOL": 0.0024,
@@ -95,7 +95,7 @@
       "liveUSD": 1.0001,
       "liveSource": "dexscreener",
       "pair": "ERC20-USDT/USDC",
-      "liqUsd": 209901045.87,
+      "liqUsd": 209901048.38,
       "pnlPct": 0,
       "pnlSOL": 0,
       "sizeSOL": 0.0024,
